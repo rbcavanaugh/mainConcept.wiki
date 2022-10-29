@@ -34,7 +34,7 @@ installing software, you may need to request administration rights for the insta
     tinytex::install_tinytex()
     ```
 
-3. Download the PNT package
+3. Download the mainConcept package
 
     Run the following code in the console in RStudio or the R GUI:
 
